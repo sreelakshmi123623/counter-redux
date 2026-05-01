@@ -23,8 +23,8 @@ function Counter() {
     <div>
       <div className="container border rounded" style={{ marginTop: "200px" }}>
         <div className="text-center">
-          <h1 className='text-primary'>Counter-Application</h1>
-          <h1 className='fw-bolder'>{count}</h1>
+          <h1 className='text-black fw-bolder'>Counter-Application</h1>
+          <h1 className='mt-5 '>{count}</h1>
         </div>
         <div className='text-center m-3 p-4'>
           <Button variant="primary m-2" onClick={()=>dispatch(increment())}>Increment</Button>
